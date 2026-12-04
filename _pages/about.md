@@ -12,6 +12,21 @@ profile:
     <p>LAAS-CNRS, OASIS team</p>
     <p>7 avenue du Colonel Roche, BP 54200</p>
     <p>31031 Toulouse cedex 4, France</p>
+    <p>
+    <a
+    id="cy-effective-orcid-url"
+    class="underline"
+     href="https://orcid.org/0000-0001-8469-4131"
+     target="orcid.widget"
+     rel="me noopener noreferrer"
+     style="vertical-align: top">
+     <img
+        src="https://orcid.org/sites/default/files/images/orcid_16x16.png"
+        style="width: 1em; margin-inline-start: 0.5em"
+        alt="ORCID iD icon"/>
+      https://orcid.org/0000-0001-8469-4131
+    </a>
+    </p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
