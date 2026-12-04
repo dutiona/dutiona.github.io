@@ -2,14 +2,34 @@
 layout: page
 permalink: /teaching/
 title: teaching
-description: Courses I teach.
+description: Courses I teach and have taught.
 nav: true
 nav_order: 6
 ---
 
-Teaching activities (several hundred hours, mostly at EPITA):
+{% assign t = site.data.teaching %}
 
-- **Advanced C++** — master level — 80h
-- **Theory of regular languages** — bachelor level, practical courses — 90h
-- **Algorithms** — bachelor level, practical courses — 60h
-- **Databases** — master level, practical courses — 15h
+I have taught computer science in higher education since {{ t.since }}: {% unless t.complete %}over {% endunless %}{{ t.total_hours }} hours recorded, from first-year bachelor (L1) to master (M2), in engineering schools. I currently teach at INP-ENSEEIHT and EPITA, and I am a member of the [ANITI](https://aniti.univ-toulouse.fr/) continuing-education teaching team (AI training for companies).
+
+{% for school in t.institutions %}
+
+### {{ school.institution }} <small>({{ school.period }})</small>
+
+<table class="table table-sm">
+  <thead>
+    <tr><th>Years</th><th>Course</th><th>Level</th><th>Hours</th></tr>
+  </thead>
+  <tbody>
+    {% for c in school.courses %}
+    <tr>
+      <td>{{ c.years }}</td>
+      <td>{{ c.course }}</td>
+      <td>{{ c.level }}</td>
+      <td>{% if c.hours %}{{ c.hours }} h{% else %}—{% endif %}</td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% endfor %}
+
+<small>Generated from the teaching record kept in my CV repository.</small>
