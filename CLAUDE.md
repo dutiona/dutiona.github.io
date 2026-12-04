@@ -18,17 +18,17 @@ Personal academic website of **Michaël Roynard** (image processing, modern C++,
 
 ## Where content lives (everything else is theme)
 
-| Path                           | What                                                                                                                                          |
-| ------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| `_bibliography/papers.bib`     | publications (jekyll-scholar). `selected={true}` → homepage; `bibtex_show={true}` → Cite button                                               |
-| `_bibliography/preprints.bib`  | **GENERATED** — self-archived preprints (rendered on `/publications/`). Do not hand-edit                                                      |
-| `papers/<slug>/`               | **GENERATED** — arxiv-style HTML of self-archived papers (static passthrough). Do not hand-edit                                               |
-| `_data/cv.yml`                 | CV (rendered by `_pages/cv.md`). Also `coauthors.yml`, `repositories.yml`, `socials.yml`                                                      |
-| `_data/teaching.yml`           | **GENERATED** by `dutiona/cv` (`tools/teaching.py --website`, from `shared/teaching.csv`); rendered by `_pages/teaching.md`. Do not hand-edit |
-| `_pages/*.md`                  | site pages (about, cv, publications, projects, repositories, teaching)                                                                        |
-| `_projects/*.md`, `_news/*.md` | project cards, news items                                                                                                                     |
-| `assets/img/photo_perso.png`   | personal assets                                                                                                                               |
-| `assets/pdf/shortcv.pdf`       | **GENERATED** — the public English short CV, copied from `dutiona/cv` (`shortcv_en/public.compressed.pdf`). Do not hand-edit                  |
+| Path                           | What                                                                                                                                                                                                                                              |
+| ------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `_bibliography/papers.bib`     | publications (jekyll-scholar). `selected={true}` → homepage; `bibtex_show={true}` → Cite button                                                                                                                                                   |
+| `_bibliography/preprints.bib`  | **GENERATED** — self-archived preprints (rendered on `/publications/`). Do not hand-edit                                                                                                                                                          |
+| `papers/<slug>/`               | **GENERATED** — arxiv-style HTML of self-archived papers (static passthrough). Do not hand-edit                                                                                                                                                   |
+| `_data/cv.yml`                 | CV (rendered by `_pages/cv.md`). Also `coauthors.yml`, `repositories.yml`, `socials.yml`                                                                                                                                                          |
+| `_data/teaching.yml`           | **GENERATED** by `dutiona/cv` (`tools/teaching.py --website`, from `shared/teaching.csv`); rendered by `_pages/teaching.md`, which also reads `planned_complete` and per-course `planned_unknown` (planned hours not known yet). Do not hand-edit |
+| `_pages/*.md`                  | site pages (about, cv, publications, projects, repositories, teaching)                                                                                                                                                                            |
+| `_projects/*.md`, `_news/*.md` | project cards, news items                                                                                                                                                                                                                         |
+| `assets/img/photo_perso.png`   | personal assets                                                                                                                                                                                                                                   |
+| `assets/pdf/shortcv.pdf`       | **GENERATED** — the public English short CV, copied from `dutiona/cv` (`shortcv_en/public.compressed.pdf`). Do not hand-edit                                                                                                                      |
 
 > **`papers/` and `_bibliography/preprints.bib` are produced by the `dutiona/papers`
 > publishing pipeline** (`tools/publish`, `make publish`). They are committed output:
