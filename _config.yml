@@ -9,14 +9,14 @@ last_name: Roynard
 contact_note: >
   The best way to reach me is by email.
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Postdoctoral researcher at the Research Laboratory of EPITA (LRE), Paris. Theoretical computer
-  science applied to image processing — generic programming in modern C++, mathematical morphology,
-  and bridging the static (C++) and dynamic (Python) worlds through JIT compilation.
+  Postdoctoral researcher in the OASIS team at LAAS-CNRS, Toulouse. Image processing, software
+  engineering and AI — compressing and compiling neural networks for embedded targets, generic
+  programming in modern C++, and bridging the static (C++) and dynamic (Python) worlds.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
   Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
-keywords: modern C++, image processing, mathematical morphology, generic programming, theoretical computer science, concepts, JIT compilation # add your own keywords or leave empty
+keywords: image processing, software engineering, artificial intelligence, embedded AI, neural network compression, FPGA, modern C++, generic programming, JIT compilation, mathematical morphology # add your own keywords or leave empty
 lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
 icon: ⚛️ # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 

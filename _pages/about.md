@@ -2,16 +2,16 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='https://www.lre.epita.fr/'>Research Laboratory of EPITA (LRE)</a>. Paris, France. Reach me by email.
+subtitle: Postdoctoral researcher, <a href='https://www.laas.fr/en/teams/oasis/'>OASIS team</a>, <a href='https://www.laas.fr/en/'>LAAS-CNRS</a>. Toulouse, France. Reach me by email.
 
 profile:
   align: right
   image: photo_perso.png
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>LRE, EPITA</p>
-    <p>14-16 rue Voltaire</p>
-    <p>94270 Le Kremlin-Bicêtre, France</p>
+    <p>LAAS-CNRS, OASIS team</p>
+    <p>7 avenue du Colonel Roche, BP 54200</p>
+    <p>31031 Toulouse cedex 4, France</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -27,8 +27,12 @@ latest_posts:
   limit: 3
 ---
 
-Hello, and welcome to my personal webpage. I am Michaël, a postdoctoral researcher at the [LRE](https://www.lre.epita.fr/) in France. My research is in theoretical computer science applied to image processing. During my Ph.D. I designed a complete _Concept_ framework for the image-processing domain, delivered through the modern C++ [Pylene library](/projects/1_project/).
+Hello, and welcome to my personal webpage. I am Michaël, a postdoctoral researcher in the [OASIS team](https://www.laas.fr/en/teams/oasis/) (OpticAl Sensors and smart Integrated Systems) at [LAAS-CNRS](https://www.laas.fr/en/), Toulouse. My research spans **image processing**, **software engineering** and **artificial intelligence**.
 
-I now investigate how to bridge the **static world** (C++ generic code) and the **dynamic world** (Python), where most of the image-processing community resides — exploring avenues such as JIT compilation to produce optimal Python bindings on-the-fly, on demand from the practitioner.
+My post-doctoral project, _from compression to compilation_, builds the missing software layer between a compressed neural network and its efficient execution on hardware close to the sensor (FPGA). It extends the CIFRE Ph.D. I co-supervise on compressing neural networks for FPGA targets, work that led to a patent co-filed by Scalian and LAAS-CNRS.
+
+Before LAAS, I was a researcher at Scalian Digital Systems (2024–2026), working on deep learning for embedded vision, and a postdoctoral researcher at the [Research Laboratory of EPITA (LRE)](https://www.lre.epita.fr/) (2022–2024), bridging the **static world** (generic C++) and the **dynamic world** (Python) through JIT compilation. During my Ph.D. I designed a complete _Concept_ framework for the image-processing domain, delivered through the modern C++ [Pylene library](/projects/1_project/).
+
+I also study memory and context architectures for autonomous AI agents ([preprint](/papers/missing-knowledge-layer/)).
 
 On a personal note, I am active on Reddit ([r/cpp](https://reddit.com/r/cpp)). I like to read good books, travel and see interesting places, good (French) food, and good music such as Pink Floyd, Rammstein, and the like.
