@@ -9,7 +9,7 @@
     - name: Languages
       value: French, English
     - name: Email
-      value: michael [dot] roynard [at] epita [dot] fr
+      value: michael [dot] roynard [at] laas [dot] fr
 
 - title: Education
   type: time_table
@@ -37,8 +37,30 @@
   type: time_table
   contents:
     - title: Postdoctoral Researcher
+      institution: OASIS team, LAAS-CNRS, Toulouse
+      year: 2026 - now
+      description:
+        - From compression to compilation — bringing neural networks close to the sensor (FPGA targets)
+        - Co-supervision of a CIFRE Ph.D. on neural-network compression for FPGA (pending patent co-owned by Scalian and LAAS-CNRS)
+    - title: Member of the continuing-education teaching team
+      institution: ANITI (Artificial and Natural Intelligence Toulouse Institute), Toulouse
+      year: 2026 - now
+      description:
+        - AI training for companies, in Hélène Tap's team
+    - title: Lecturer
+      institution: EPITA (since 2017) and INP-ENSEEIHT (since 2025)
+      year: 2017 - now
+      description:
+        - Functional programming, language translation (compilation), RISC-V on FPGA; see the teaching page
+    - title: Researcher
+      institution: Scalian Digital Systems, Toulouse
+      year: 2024 - 2026
+      description:
+        - Applied AI research for embedded vision (UAVs, industrial and critical systems)
+        - Camouflaged-object detection on UAV imagery; landing-zone detection deployed on NXP i.MX8 (INT8, ONNX Runtime)
+    - title: Postdoctoral Researcher
       institution: Research Laboratory of EPITA (LRE), Paris
-      year: 2022 - now
+      year: 2022 - 2024
       description:
         - Bridging the static (C++) and dynamic (Python) worlds for image processing through JIT compilation
         - Generic, high-performance image-processing algorithms (Pylene)
@@ -47,10 +69,10 @@
   type: time_table
   contents:
     - title: <a href="https://gitlab.lrde.epita.fr/olena/pylene">Pylene</a>
-      year: 2016 - now
+      year: 2016 - 2024
       description: Modern C++ image-processing library targeting genericity and efficiency (mathematical morphology).
     - title: <a href="https://github.com/dutiona/blackmagic">Blackmagic</a>
-      year: 2017 - now
+      year: 2017 - 2018 (archived)
       description: C++ metaprogramming library inspired by Boost.Hana (concepts, tuples, monadic functional programming).
 
 - title: Academic Interests
@@ -58,12 +80,16 @@
   contents:
     - title: Image processing
       items:
-        - Mathematical morphology
-        - Generic, high-performance algorithms
-    - title: Generic programming in modern C++
+        - Deep learning for embedded vision
+        - Mathematical morphology; generic, high-performance algorithms
+    - title: Software engineering
       items:
-        - Concepts, ranges, and views; zero-cost abstraction
-        - Bridging the static (C++) and dynamic (Python) worlds via JIT compilation
+        - Generic programming in modern C++ (concepts, ranges, views; zero-cost abstraction)
+        - Compilation and JIT, bridging the static (C++) and dynamic (Python) worlds
+    - title: Artificial intelligence
+      items:
+        - Neural-network compression and compilation for embedded targets (FPGA, NPU)
+        - Memory and cognitive architectures for autonomous agents
 
 - title: Other Interests
   type: list

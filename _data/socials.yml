@@ -1,8 +1,12 @@
 # Social links rendered by the jekyll-socials plugin (https://github.com/george-gca/jekyll-socials).
 # Displayed in the order defined here.
-email: michael.roynard@epita.fr # your email address
-scholar_userid: F5FNQYQAAAAJ # Google Scholar ID
+email: michael.roynard@laas.fr # your email address
 orcid_id: 0000-0001-8469-4131 # ORCID iD
+scholar_userid: F5FNQYQAAAAJ # Google Scholar ID
+arxiv_id: roynard_m_1 # arXiv author ID
+hal_id: michael-roynard # HAL idHal (cv.hal.science)
+dblp_url: https://dblp.org/pid/243/7347.html # DBLP
+research_gate_profile: Michael-Roynard # ResearchGate
 github_username: dutiona # GitHub
 stackoverflow_id: 5524039 # Stack Overflow
 x_username: dutiona # X / Twitter
