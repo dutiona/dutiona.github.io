@@ -25,7 +25,7 @@ I have taught computer science in higher education since {{ t.since }}: {% unles
       <td>{{ c.years }}</td>
       <td>{{ c.course }}</td>
       <td>{{ c.level }}</td>
-      <td>{% if c.hours %}{{ c.hours }} h{% else %}—{% endif %}{% if c.planned %} (+{{ c.planned }} h planned){% endif %}</td>
+      <td>{% if c.hours %}{{ c.hours }} h{% else %}—{% endif %}{% if c.planned %} (+{{ c.planned }} h planned){% elsif c.planned_unknown %} (+ planned, hours TBD){% endif %}</td>
     </tr>
     {% endfor %}
   </tbody>
