@@ -9,9 +9,9 @@ profile:
   image: photo_perso.png
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>LAAS-CNRS, OASIS team</p>
-    <p>7 avenue du Colonel Roche, BP 54200</p>
-    <p>31031 Toulouse cedex 4, France</p>
+    <p>LAAS-CNRS, OASIS team — ENSEEIHT</p>
+    <p>2 rue Charles Camichel</p>
+    <p>31000 Toulouse, France</p>
     <p>
     <a
     id="cy-effective-orcid-url"
