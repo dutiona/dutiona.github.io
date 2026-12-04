@@ -47,9 +47,9 @@
       year: 2026 - now
       description:
         - AI training for companies, in Hélène Tap's team
-    - title: Part-time lecturer
-      institution: INP-ENSEEIHT and EPITA
-      year: 2023 - now
+    - title: Lecturer
+      institution: EPITA (since 2017) and INP-ENSEEIHT (since 2025)
+      year: 2017 - now
       description:
         - Functional programming, language translation (compilation), RISC-V on FPGA; see the teaching page
     - title: Researcher
