@@ -37,12 +37,12 @@ institutions:
         planned: null
       - course: "Chiffrement et codes correcteurs"
         level: "L3"
-        years: "2023 – 2027"
+        years: "2023 – 2024, 2025 – 2027"
         hours: 96
         planned: 14
       - course: "Construction de compilateurs"
         level: "L3"
-        years: "2023 – 2027"
+        years: "2023 – 2025, 2026 – 2027"
         hours: 48
         planned: 24
       - course: "Programmation fonctionnelle"
