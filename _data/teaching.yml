@@ -2,8 +2,8 @@
 since: 2017
 total_hours: 571
 planned_hours: 30
-complete: true # false while some courses have unknown hours
-planned_complete: false # false while some planned courses have unknown hours
+complete: true # false while some given hours are unknown
+planned_complete: false # false while some planned hours are unknown
 institutions:
   - institution: "ENSEEIHT"
     period: "2025 – present"
