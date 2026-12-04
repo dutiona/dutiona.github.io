@@ -69,10 +69,10 @@
   type: time_table
   contents:
     - title: <a href="https://gitlab.lrde.epita.fr/olena/pylene">Pylene</a>
-      year: 2016 - now
+      year: 2016 - 2024
       description: Modern C++ image-processing library targeting genericity and efficiency (mathematical morphology).
     - title: <a href="https://github.com/dutiona/blackmagic">Blackmagic</a>
-      year: 2017 - now
+      year: 2017 - 2018 (archived)
       description: C++ metaprogramming library inspired by Boost.Hana (concepts, tuples, monadic functional programming).
 
 - title: Academic Interests
