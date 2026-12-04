@@ -7,7 +7,7 @@ institutions:
   - institution: "ENSEEIHT"
     period: "2025 – present"
     courses:
-      - course: "RISC-V et cœurs logiciels sur FPGA"
+      - course: "Introduction à RISC-V"
         level: "M2"
         years: "2026 – 2027"
         hours: 2
@@ -26,7 +26,7 @@ institutions:
     period: "2017 – present"
     courses:
       - course: "C++ avancé (spécialité)"
-        level: ""
+        level: "M2"
         years: "2025 – 2027"
         hours: 12
         planned: 12
