@@ -22,7 +22,7 @@ Personal academic website of **Michaël Roynard** (image processing, modern C++,
 |---|---|
 | `_bibliography/papers.bib` | publications (jekyll-scholar). `selected={true}` → homepage; `bibtex_show={true}` → Cite button |
 | `_data/cv.yml` | CV (rendered by `_pages/cv.md`). Also `coauthors.yml`, `repositories.yml`, `socials.yml` |
-| `_data/teaching.yml` | **GENERATED** by `dutiona/cv` (`tools/teaching.py --website`, from `shared/teaching.csv`); rendered by `_pages/teaching.md`. Do not hand-edit |
+| `_data/teaching.yml` | **GENERATED** by `dutiona/cv` (`tools/teaching.py --website`, from `shared/teaching.csv`); rendered by `_pages/teaching.md`, which also reads `planned_complete` and per-course `planned_unknown` (planned hours not known yet). Do not hand-edit |
 | `_pages/*.md` | site pages (about, cv, publications, projects, repositories, teaching) |
 | `_projects/*.md`, `_news/*.md` | project cards, news items |
 | `assets/img/photo_perso.png` | personal assets |
