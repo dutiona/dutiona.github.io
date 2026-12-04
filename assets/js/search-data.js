@@ -39,13 +39,16 @@ ninja.data = [{
           },
         },{id: "nav-teaching",
           title: "teaching",
-          description: "Courses I teach.",
+          description: "Courses I teach and have taught.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
           },
         },{id: "news-personal-website-rebuilt-on-a-modern-al-folio-and-back-online",
           title: 'Personal website rebuilt on a modern al-folio and back online. 🎉',
+          description: "",
+          section: "News",},{id: "news-i-joined-the-oasis-team-at-laas-cnrs-in-toulouse-as-a-postdoctoral-researcher",
+          title: 'I joined the OASIS team at LAAS-CNRS in Toulouse as a postdoctoral researcher....',
           description: "",
           section: "News",},{id: "projects-pylene",
           title: 'Pylene',
@@ -67,7 +70,14 @@ ninja.data = [{
         title: 'email',
         section: 'Socials',
         handler: () => {
-          window.open("mailto:%6D%69%63%68%61%65%6C.%72%6F%79%6E%61%72%64@%65%70%69%74%61.%66%72", "_blank");
+          window.open("mailto:%6D%69%63%68%61%65%6C.%72%6F%79%6E%61%72%64@%6C%61%61%73.%66%72", "_blank");
+        },
+      },{
+        id: 'social-orcid',
+        title: 'ORCID',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://orcid.org/0000-0001-8469-4131", "_blank");
         },
       },{
         id: 'social-scholar',
@@ -77,11 +87,32 @@ ninja.data = [{
           window.open("https://scholar.google.com/citations?user=F5FNQYQAAAAJ", "_blank");
         },
       },{
-        id: 'social-orcid',
-        title: 'ORCID',
+        id: 'social-arxiv',
+        title: 'arXiv',
         section: 'Socials',
         handler: () => {
-          window.open("https://orcid.org/0000-0001-8469-4131", "_blank");
+          window.open("https://arxiv.org/a/roynard_m_1.html", "_blank");
+        },
+      },{
+        id: 'social-hal',
+        title: 'HAL',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://cv.hal.science/michael-roynard", "_blank");
+        },
+      },{
+        id: 'social-dblp',
+        title: 'DBLP',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://dblp.org/pid/243/7347.html", "_blank");
+        },
+      },{
+        id: 'social-researchgate',
+        title: 'ResearchGate',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.researchgate.net/profile/Michael-Roynard/", "_blank");
         },
       },{
         id: 'social-github',
