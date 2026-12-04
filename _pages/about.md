@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: Postdoctoral researcher, <a href='https://www.laas.fr/en/teams/oasis/'>OASIS team</a>, <a href='https://www.laas.fr/en/'>LAAS-CNRS</a>. Toulouse, France. Reach me by email.
+subtitle: Postdoctoral researcher, <a href='https://www.laas.fr/en/teams/oasis/'>OASIS team</a>, <a href='https://www.laas.fr/en/'>LAAS-CNRS</a> · <a href='https://aniti.univ-toulouse.fr/'>ANITI</a>. Toulouse, France. Reach me by email.
 
 profile:
   align: right
@@ -47,6 +47,8 @@ Hello, and welcome to my personal webpage. I am Michaël, a postdoctoral researc
 My post-doctoral project, _from compression to compilation_, builds the missing software layer between a compressed neural network and its efficient execution on hardware close to the sensor (FPGA). It extends the CIFRE Ph.D. I co-supervise on compressing neural networks for FPGA targets, work that led to a patent co-filed by Scalian and LAAS-CNRS.
 
 Before LAAS, I was a researcher at Scalian Digital Systems (2024–2026), working on deep learning for embedded vision, and a postdoctoral researcher at the [Research Laboratory of EPITA (LRE)](https://www.lre.epita.fr/) (2022–2024), bridging the **static world** (generic C++) and the **dynamic world** (Python) through JIT compilation. During my Ph.D. I designed a complete _Concept_ framework for the image-processing domain, delivered through the modern C++ [Pylene library](/projects/1_project/).
+
+I teach at INP-ENSEEIHT and EPITA, and I am a member of the [ANITI](https://aniti.univ-toulouse.fr/) continuing-education teaching team, in Hélène Tap's team, which trains companies in AI. See [teaching](/teaching/).
 
 I also study memory and context architectures for autonomous AI agents ([preprint](/papers/missing-knowledge-layer/)).
 

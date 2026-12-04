@@ -41,7 +41,17 @@
       year: 2026 - now
       description:
         - From compression to compilation — bringing neural networks close to the sensor (FPGA targets)
-        - Co-supervision of a CIFRE Ph.D. on neural-network compression for FPGA (patent co-filed by Scalian and LAAS-CNRS)
+        - Co-supervision of a CIFRE Ph.D. on neural-network compression for FPGA (pending patent co-owned by Scalian and LAAS-CNRS)
+    - title: Member of the continuing-education teaching team
+      institution: ANITI (Artificial and Natural Intelligence Toulouse Institute), Toulouse
+      year: 2026 - now
+      description:
+        - AI training for companies, in Hélène Tap's team
+    - title: Part-time lecturer
+      institution: INP-ENSEEIHT and EPITA
+      year: 2023 - now
+      description:
+        - Functional programming, language translation (compilation), RISC-V on FPGA; see the teaching page
     - title: Researcher
       institution: Scalian Digital Systems, Toulouse
       year: 2024 - 2026
