@@ -44,7 +44,7 @@ latest_posts:
 
 Hello, and welcome to my personal webpage. I am Michaël, a postdoctoral researcher in the [OASIS team](https://www.laas.fr/en/teams/oasis/) (OpticAl Sensors and smart Integrated Systems) at [LAAS-CNRS](https://www.laas.fr/en/), Toulouse. My research spans **image processing**, **software engineering** and **artificial intelligence**.
 
-My post-doctoral project, _from compression to compilation_, builds the missing software layer between a compressed neural network and its efficient execution on hardware close to the sensor (FPGA). It extends the CIFRE Ph.D. I co-supervise on compressing neural networks for FPGA targets, work that led to a patent co-filed by Scalian and LAAS-CNRS.
+My post-doctoral project, _from compression to compilation_, builds the missing software layer between a compressed neural network and its efficient execution on hardware close to the sensor (FPGA). It extends the CIFRE Ph.D. I co-supervise on compressing neural networks for FPGA targets, work that led to a pending patent co-owned by Scalian and LAAS-CNRS.
 
 Before LAAS, I was a researcher at Scalian Digital Systems (2024–2026), working on deep learning for embedded vision, and a postdoctoral researcher at the [Research Laboratory of EPITA (LRE)](https://www.lre.epita.fr/) (2022–2024), bridging the **static world** (generic C++) and the **dynamic world** (Python) through JIT compilation. During my Ph.D. I designed a complete _Concept_ framework for the image-processing domain, delivered through the modern C++ [Pylene library](/projects/1_project/).
 
